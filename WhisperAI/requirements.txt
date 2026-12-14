@@ -1,0 +1,10 @@
+PySide6-Essentials==6.12.1
+comtypes==1.5.0
+pywin32==312
+python-dotenv==1.2.4
+openai==3.68.0
+google-genai==3.9.0
+ollama==0.6.5
+aiohttp==3.14.5
+beautifulsoup4==4.15.0
+defusedxml==0.7.1
